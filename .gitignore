@@ -1,0 +1,29 @@
+# Logs, transfer state, and exit status files
+*.log
+*.exit_code
+*.pid
+logs/
+state/
+steamos-pengvin-transfer/
+
+# Secrets, credentials, SSH keys, and environment files (never commit!)
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*passfile*
+secrets/
+
+# Config backups and temporary files
+*.bak
+*.bak.*
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
